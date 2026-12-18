@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="6502Emulator/6502Emulator.vcxproj" Id="affe15a9-29f7-4141-8b2a-36ae9b08a628" />
+  <Project Path="6502Exe/6502Exe.vcxproj" Id="29caf8c2-f23c-49a0-a9cc-6777e6a7eca2" />
+  <Project Path="6502Lib/6502Lib.vcxproj" Id="084f5d42-9e58-4a0b-8ca9-e65fadb11f05" />
+</Solution>
