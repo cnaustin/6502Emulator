@@ -19,9 +19,9 @@ A cycle-accurate MOS Technology 6502 / 65C02 CPU emulator written in C++. Built 
 * Windows with **Visual Studio** (Desktop development with C++ workload installed).
 
 ### Building and Running
-1. Clone the repository:
+   1. Clone the repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/cnaustin/6502Emulator.git
    cd 6502Emulator
    ```
 
