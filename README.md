@@ -22,7 +22,9 @@ A cycle-accurate MOS Technology 6502 / 65C02 CPU emulator written in C++. Built 
 1. Clone the repository:
    ```bash
    git clone https://github.com
+   cd 6502Emulator
    ```
+
 2. Open `6502Emulator.slnx` in Visual Studio.
 3. Ensure `wozmon-emu6502.bin` is placed in the working directory (or update the file path in `main_6502.cpp`).
 4. Select **Debug** or **Release** (`x64`) and press **Ctrl + F5** to build and run.
